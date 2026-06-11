@@ -3,8 +3,7 @@ layout: default
 ---
 
 # Guillem Pascual Astivill
-![Profile](assets/images/profile.jpeg)
-
+<img src="assets/images/profile.jpg" alt="Guillem Pascual Astivill" style="max-width: 200px; border-radius: 50%; display: block; margin: 0 auto 20px;">
 I am a PhD student at the University of California, San Diego (UCSD), in the department of Mechanical and Aerospace Engineering, specializing in control theory and mathematics.
 
 ## Research Interests
@@ -14,10 +13,21 @@ I am a PhD student at the University of California, San Diego (UCSD), in the dep
 * Optimal Transport & Wasserstein Metrics
 
 ## Publications
-* **Banach Control Barrier Functions**
-  *American Control Conference* (2026). Collaborators: Xuting Gao, Scott Brown, Sonia Martinez.
-* **Input-to-State Stability of Gradient Flows in Distributional Space**
-  *Submitted to CDC* (2026).
+
+* **G. Pascual** and S. Martínez. "Input-to-State Stability of Gradient Flows in Distributional Space." *arXiv preprint*, 2026. 
+  [[arXiv:2603.28910](https://arxiv.org/abs/2603.28910)]
+
+
+* X. Gao, **G. Pascual**, S. Brown, and S. Martínez. "Banach control barrier functions for large-scale swarm control." *American Control Conference (ACC)*, 2026. To appear.
+  [[arXiv:2602.05011](https://arxiv.org/abs/2602.05011)]
+
+* G. C. Bartra, F. Lemic, **G. Pascual**, A. P. Rodas, J. Struye, C. Delgado, and X. C. Perez. "Graph neural networks as an enabler of terahertz-based flow-guided nanoscale localization over highly erroneous raw data." *IEEE Journal on Selected Areas in Communications*, 42 (8), 1992-2008, 2024. 
+  [[DOI:10.1109/JSAC.2024.3365319](https://doi.org/10.1109/JSAC.2024.3365319)]
+
+* **G. Pascual**, F. Lemic, C. Delgado, and X. Costa-Pérez. "Analytical modelling of raw data for flow-guided in-body nanoscale localization." *IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN)*, 2024.
+  [[DOI:10.1109/ICMLCN56611.2024.10574000](https://doi.org/10.1109/ICMLCN56611.2024.10574000)]
+
 
 ## Projects
-* **Communication-free syncrhonization**
+* **Communication-free synchronization of colliding robots** *Preparing for submission* (2026).  
+  [[Code](https://github.com/GuillemPascualAstivill/Communication-free-synchronization-of-colliding-robots)]
