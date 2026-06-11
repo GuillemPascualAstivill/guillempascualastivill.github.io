@@ -2,12 +2,13 @@
 layout: default
 ---
 
-# Guillem Pascual Astivill
-<img src="assets/images/profile.jpg" alt="Guillem Pascual Astivill" style="max-width: 200px; border-radius: 50%; display: block; margin: 0 auto 20px;">
-I am a PhD student at the University of California, San Diego (UCSD), in the department of Mechanical and Aerospace Engineering, specializing in control theory and mathematics.
+# About Me
+<img src="assets/images/profile.jpg" alt="Guillem Pascual Astivill" style="max-width: 220px; height: auto; border-radius: 4px; display: block; margin: 0 auto 20px;">
+
+I am a PhD student at the University of California, San Diego (UCSD), working under the supervision of Professor Sonia Martínez in the department of Mechanical and Aerospace Engineering, specializing in control theory and mathematics.
 
 ## Research Interests
- My research focuses on adapting control theoretic concepts such as safety, robustness and stability to the space of probability distributions, mainly by leveraging the Wasserstein metric. By modeling swarms as probabiltiy distributions we aim to apply that framework to the control of large-scale multi agent systems, which also requires to bridge the microscopic and macroscopic perspectives of the system. Some topic related to my recent work are:
+ My research focuses on adapting control theoretic concepts such as safety, robustness and stability to the space of probability distributions, mainly by leveraging the Wasserstein metric. By modeling swarms as probability distributions we aim to apply that framework to the control of large-scale multi agent systems, which also requires to bridge the microscopic and macroscopic perspectives of the system. Some topics related to my recent work are:
 * Banach Control Barrier Functions (CBF)
 * Distributional Input-to-State Stability (dISS)
 * Optimal Transport & Wasserstein Metrics
