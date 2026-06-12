@@ -6,14 +6,90 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#157878">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    
+    <style>
+      /* 1. New Inner Wrapper */
+      .header-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 800px; 
+        margin: 0 auto;   
+      }
+      
+      .header-text-container {
+        flex: 1;
+        text-align: left;
+        padding-right: 20px;
+      }
+      
+      .header-image-container {
+        flex: 0 0 auto;
+      }
+      
+      /* 2. Text Sizing */
+      .project-name { 
+        font-size: 2.2rem !important; 
+        margin-top: 0;
+        margin-bottom: 5px;
+      }
+      
+      .project-tagline {
+        color: rgba(255, 255, 255, 0.9); 
+        font-size: 1.1em; 
+        font-weight: normal;
+        margin-bottom: 15px; /* Added spacing below the tagline */
+      }
+       
+      .contact-info {
+        display: flex;         /* Tells the browser to use Flexbox layout */
+        flex-direction: column; /* Forces items to stack on top of each other */
+        align-items: flex-start; /* Aligns both elements perfectly to the left side */
+        font-size: 1rem;
+        color: white;
+      }
+
+      .email-text {
+        font-family: "Courier New", Courier, monospace;
+        background-color: rgba(0, 0, 0, 0.1);
+        padding: 3px 6px;
+        border-radius: 4px;
+        margin-bottom: 8px;    /* Adds a clean gap below the email before the link starts */
+      }
+
+      .scholar-link {
+        color: white;
+        font-weight: bold;
+        text-decoration: none;
+        margin-left: 0;        /* Reset this to 0 since it is no longer side-by-side */
+        border-bottom: 1px solid white; 
+      }
+      .scholar-link:hover {
+        color: #a7f3d0; /* Turns light green when you hover over it */
+        border-bottom-color: #a7f3d0;
+      }
+    </style>
   </head>
   <body>
     <section class="page-header">
       
-      <h1 class="project-name">{{ site.title }}</h1>
-      <h2 class="project-tagline">{{ site.description }}</h2>
-      
-      <img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Guillem Pascual Astivill" style="max-width: 200px; height: auto; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); margin-top: 20px;">
+      <div class="header-inner">
+        
+        <div class="header-text-container">
+          <h1 class="project-name">{{ site.title }}</h1>
+          <p class="project-tagline">{{ site.description }}</p>
+          
+          <div class="contact-info">
+            <span class="email-text">gpascual [at] ucsd [dot] edu</span>
+            <a href="https://scholar.google.com/citations?hl=es&user=AlUL7FwAAAAJ" class="scholar-link" target="_blank">Google Scholar</a>
+          </div>
+        </div>
+        
+        <div class="header-image-container">
+          <img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Guillem Pascual Astivill" style="max-width: 150px; height: auto; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+        </div>
+        
+      </div>
       
     </section>
 
