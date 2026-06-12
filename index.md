@@ -3,8 +3,6 @@ layout: default
 ---
 
 # About Me
-<img src="assets/images/profile.jpg" alt="Guillem Pascual Astivill" style="max-width: 220px; height: auto; border-radius: 4px; display: block; margin: 0 auto 20px;">
-
 I am a PhD student at the University of California, San Diego (UCSD), working under the supervision of Professor Sonia Martínez in the department of Mechanical and Aerospace Engineering, specializing in control theory and mathematics.
 
 ## Research Interests
@@ -13,7 +11,7 @@ I am a PhD student at the University of California, San Diego (UCSD), working un
 * Distributional Input-to-State Stability (dISS)
 * Optimal Transport & Wasserstein Metrics
 
-## Publications
+# Publications
 
 * **G. Pascual** and S. Martínez. "Input-to-State Stability of Gradient Flows in Distributional Space." *arXiv preprint*, 2026. 
   [[arXiv:2603.28910](https://arxiv.org/abs/2603.28910)]
@@ -29,6 +27,6 @@ I am a PhD student at the University of California, San Diego (UCSD), working un
   [[DOI:10.1109/ICMLCN56611.2024.10574000](https://doi.org/10.1109/ICMLCN56611.2024.10574000)]
 
 
-## Projects
+## Ongoing Projects
 * **Communication-free synchronization of colliding robots** *Preparing for submission* (2026).  
   [[Code](https://github.com/GuillemPascualAstivill/Communication-free-synchronization-of-colliding-robots)]
