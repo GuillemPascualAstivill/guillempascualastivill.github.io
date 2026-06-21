@@ -21,10 +21,10 @@ I am a PhD student at the University of California, San Diego (UCSD), working un
   [[arXiv:2602.05011](https://arxiv.org/abs/2602.05011)]
 
 * G. C. Bartra, F. Lemic, **G. Pascual**, A. P. Rodas, J. Struye, C. Delgado, and X. C. Perez. "Graph neural networks as an enabler of terahertz-based flow-guided nanoscale localization over highly erroneous raw data." *IEEE Journal on Selected Areas in Communications*, 42 (8), 1992-2008, 2024. 
-  [[DOI:10.1109/JSAC.2024.3365319](https://doi.org/10.1109/JSAC.2024.3365319)]
+  [[DOI:10.1109/JSAC.2024.3399257](https://doi.org/10.1109/JSAC.2024.3399257)]
 
 * **G. Pascual**, F. Lemic, C. Delgado, and X. Costa-Pérez. "Analytical modelling of raw data for flow-guided in-body nanoscale localization." *IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN)*, 2024.
-  [[DOI:10.1109/ICMLCN56611.2024.10574000](https://doi.org/10.1109/ICMLCN56611.2024.10574000)]
+  [[DOI:10.1109/ICMLCN59089.2024.10625169](https://doi.org/10.1109/ICMLCN59089.2024.10625169)]
 
 
 ## Ongoing Projects
